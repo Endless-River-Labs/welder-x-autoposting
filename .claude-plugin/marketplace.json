@@ -1,0 +1,20 @@
+{
+  "name": "welder-x-autoposting",
+  "owner": {
+    "name": "Endless River",
+    "email": "hello@weldergtm.com",
+    "url": "https://weldergtm.com"
+  },
+  "metadata": {
+    "description": "Post text, threads, photos, videos and polls to your X account from Claude, schedule them, read replies and answer.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "welder-x-autoposting",
+      "source": "./",
+      "description": "Post text, threads, photos, videos and polls to your X account from Claude, schedule them, read replies and answer.",
+      "version": "1.0.0"
+    }
+  ]
+}
